@@ -25,7 +25,6 @@ The following independent variables are used:
 
 - Quantity
 - Discount
-- Profit
 
 **Target Variable:**
 - Sales
